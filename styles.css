@@ -1,0 +1,32 @@
+:root{--bg:#fff;--fg:#14213d;--soft:#f2f4f7;--line:#d8dde6;--tape:#2e7d46;--ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a30;--fg:#eef1f7;--soft:#1a2744;--line:#31405f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101a30;--fg:#eef1f7;--soft:#1a2744;--line:#31405f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 "Sofia Sans",system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-block:16px}
+.logo{font-weight:800;font-size:1.7rem;background:var(--tape);color:var(--ink);padding:0 14px;transform:rotate(-2deg);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;flex:1}
+nav a{color:inherit;text-decoration:none;font-weight:600;border-bottom:4px solid transparent}
+nav a[aria-current]{border-color:var(--tape)}
+select,input,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px}
+main{min-height:65vh;padding-block:56px}
+h1{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.08;margin:0 0 20px;font-weight:800;overflow-wrap:anywhere}
+h2{margin:48px 0 12px}
+p{max-width:65ch}
+.hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.hero>div:first-child{flex:1 1 380px}
+.hero img{flex:1 1 360px;min-width:0;width:100%}
+img{max-width:100%;border-radius:6px}
+.item img{width:100%;aspect-ratio:9/7;object-fit:contain;background:var(--soft);display:block;margin-top:8px}
+.btn{display:inline-block;background:var(--tape);color:var(--ink);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:4px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.item{border-top:10px solid var(--tape);padding-top:4px}
+.item h3{margin:8px 0}
+.spec{background:var(--soft);padding:16px 22px;margin:24px 0}
+a{color:inherit}
+form{display:grid;gap:12px;max-width:520px;justify-items:start}
+form>*:not(a){width:100%}
+footer{background:var(--soft);padding:24px 0;font-size:.95rem}
